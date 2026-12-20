@@ -1,4 +1,4 @@
-# HWA26-D6WX
+
 
 \\# Smart IoT Soil Moisture Monitoring System (`HWA26-D6WX`)
 
